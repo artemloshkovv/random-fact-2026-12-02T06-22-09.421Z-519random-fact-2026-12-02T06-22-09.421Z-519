@@ -1,2 +1,5 @@
-# random-fact-2026-12-02T06-22-09.421Z-519random-fact-2026-12-02T06-22-09.421Z-519
-"Daily unique fact: " + steps.code.$return_value.fact
+# Daily Random Fact
+
+Throughout the South, peanuts were known as "Monkey Nuts," and "Goober peas," before the civil war
+
+*Generated on 2026-12-02T06:22:15.399Z*
